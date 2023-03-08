@@ -1,0 +1,18 @@
+*Player Datas*
+
+| Data Name | Type | Args | Source |
+| dbid | number | null | Returns the player's database id. |
+| account | number | null | Returns the player's account database id. |
+| age | number | null | Returns the age of the player. |
+| height | number | null | Returns the height of the player. |
+| weight | number | null | Returns the weight of the player. |
+| gender | number | 1 (Male) / 2 (Female) | Returns the gender of the player. |
+| model | number | null | Returns the character model of the player. |
+| money | number | null | Returns all the money data on the player. |
+| hunger | number | null | Returns all hunger data on the player. |
+| thirst | number | null | Returns all thirst data on the player. |
+| dead | number | 0 (Live) / 1 (Died) | Returns whether the player is dead or alive. |
+| walk | number | null | Returns the player's gait style. |
+
+*Vehicle Datas*
+very soon
