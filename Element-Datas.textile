@@ -1,6 +1,6 @@
-*Player Datas*
+**Player Datas**
 
-| Data Name | Type | Args | Source |
+| *Data Name* | *Type* | *Args* | *Source* |
 | dbid | number | null | Returns the player's database id. |
 | account | number | null | Returns the player's account database id. |
 | age | number | null | Returns the age of the player. |
