@@ -1,0 +1,3 @@
+| *Function* | *Resource* | *Source* | *Example* |
+| getFont | fonts | Take the font and size you specified.| exports.fonts:getFont("Roboto", 9) |
+| getIcon | fonts | Returns the one you specify from the icons in the list. | exports.fonts:getIcon("github") |
