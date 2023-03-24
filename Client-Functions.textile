@@ -3,3 +3,4 @@
 | getIcon | fonts | Returns the one you specify from the icons in the list. | exports.fonts:getIcon("github") |
 | getItems | items | Returns the table of all the player's items. | exports.items:getItems(localPlayer) |
 | hasItem | items | Sends whether the item specified on the player exists or not. | exports.items:hasItem(7,0) |
+| loadFunctions | dxlibrary | Returns useful functions for dx. | assert(loadstring(exports.dxlibrary:loadFunctions()))() |
