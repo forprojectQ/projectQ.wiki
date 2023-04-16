@@ -10,4 +10,10 @@ _Check out the Server Functions page._
 | playerid | number | null | Returns the player's id. |
 
 *Vehicle Datas*
-very soon
+
+| *Data Name* | *Type* | *Args* | *Source* |
+| dbid | number | null | Returns the vehicle's database id. |
+| fuel | number | null | Returns the vehicle's fuel. |
+| tax  | number | null | Returns the vehicle's total tax. |
+| carshop_price | number | null | Returns the vehicle's default vehlib price. |
+| carshop_tax| number | null | Returns the vehicle's default vehlib tax. |
