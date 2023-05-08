@@ -14,6 +14,7 @@ _Check out the Server Functions page._
 | money | number | null | Player's money |
 | hunger | number | null | Returns the player's hunger status. It works as a %. |
 | thirst | number | null | Returns the player's thirst status. It works as a %. |
+| injured | number | null | Returns the injured state of the player. / 1 = injured 0 = uninjured |
 
 *Vehicle Datas*
 
