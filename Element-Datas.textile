@@ -8,6 +8,9 @@ _Check out the Server Functions page._
 | dbid | number | null | Returns the player's database id. |
 | account.id | number | null | Returns the player's account database id. |
 | playerid | number | null | Returns the player's id. |
+| adminduty | number | null | Returns the  player's admin duty. |
+| gmduty | number | null | Returns the  player's supporter duty. |
+| message.target | element | null | Returns the player who last messaged the player. |
 
 *Vehicle Datas*
 
