@@ -23,4 +23,6 @@ _Check out the Server Functions page._
 | fuel | number | null | Returns the vehicle's fuel. |
 | tax  | number | null | Returns the vehicle's total tax. |
 | carshop_price | number | null | Returns the vehicle's default vehlib price. |
-| carshop_tax| number | null | Returns the vehicle's default vehlib tax. |
+| carshop_tax | number | null | Returns the vehicle's default vehlib tax. |
+| info | table | library_id, brand, model, year, notes | Returns the vehicle's information. |
+| window | number | null | Returns the window state of the vehicle. / 1 = open 0 = closed |
